@@ -23,9 +23,9 @@ random.seed(39)
 np.random.seed(39)
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_2986.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_plus_1742.csv"),
+    Path("/data/loto7_4728_k95.csv"),
+    Path("/data/loto7_4728_k95_loto_2986.csv"),
+    Path("/data/loto7_4728_k95_loto_plus_1742.csv"),
 )
 
 N = 39
@@ -1207,7 +1207,7 @@ Test doprinos lokalnih razlika: +0.005142 po kolu.
 Zavrsno ucenje: svi istorijski prelazi.
 Ucenje: iteracija 202 | gradijent: 0.000157392
 Pretraga NEXT: grananje po normalizovanim kvantnim uslovima.
-NEXT: [3, 7, 8, 23, 26, 34, 38]
+NEXT: [3, x, 8, y, 26, z, 38]
 
 CSV: loto7_4728_k95_loto_2986.csv
 Ucenje lokalnih potencijala: reg=0.001.
@@ -1220,7 +1220,7 @@ PROVERA: model na testu nije nadmasio neutralnu raspodelu.
 Test doprinos lokalnih razlika: +0.000147 po kolu.
 Zavrsno ucenje: svi istorijski prelazi.
 Pretraga NEXT: grananje po normalizovanim kvantnim uslovima.
-NEXT: [5, 10, 22, 28, 32, 33, 39]
+NEXT: [5, x, 22, y, 32, z, 39]
 
 CSV: loto7_4728_k95_loto_plus_1742.csv
 Ucenje lokalnih potencijala: reg=0.001.
@@ -1233,7 +1233,7 @@ PROVERA: model na testu nije nadmasio neutralnu raspodelu.
 Test doprinos lokalnih razlika: +0.006163 po kolu.
 Zavrsno ucenje: svi istorijski prelazi.
 Pretraga NEXT: grananje po normalizovanim kvantnim uslovima.
-NEXT: [4, 8, 10, 19, 26, 34, 37]
+NEXT: [4, x, 10, y, 26, z, 37]
 """
 
 
